@@ -1,0 +1,208 @@
+*{
+    margin: 7px;
+}
+body{
+    max-width: 1250px;
+    margin: auto;
+}
+.header{
+    max-width: 1250px;
+    display: flex;
+    gap: 400px;
+}
+.upper-buttons{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+.monetochka-text{
+    margin: 40px;
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    justify-content: end;
+}
+button{
+    background-color: white;
+    color: rgb(22, 177, 22);
+    height: 30px;
+    width: 120px;
+    margin: 3px;
+}
+.section-text{
+    width: 50%;
+    display: flex;
+    flex-wrap: wrap;
+}
+section{
+    display: flex;
+}
+.section1{
+    display: flex;
+    max-width: 1250px;
+}
+.right1{
+    padding: 30px;
+    width: 50%;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(255, 227, 216, 1);
+}
+.right1 img{
+    width: 70%;
+}
+.left1{
+    padding: 30px;
+    width: 50%;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(221, 239, 232, 1);
+}
+.left1 img{
+    width: 70%;
+}
+.section2{
+    margin: 20px;
+    max-width: 1250px;
+    background-color:rgba(255, 242, 203, 1);
+    display: flex;
+    gap: 20px;
+    border-radius: 15px;
+    flex-direction: column;
+}
+.sectionimg{
+    display: flex;
+    justify-content: space-between;
+}
+.section2 p{
+    max-width: 1000px;
+    justify-content: center;
+    text-align: center;
+    margin: auto;
+}
+.section3{
+    display: flex;
+    background-color: rgba(221, 239, 232, 1);
+}
+.imgcoin{
+    height: 400px;
+    margin: 40px;
+}
+.bottom{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    background-color: rgba(221, 239, 232, 1);
+}
+.bottom-text{
+    max-width: 50%;
+}
+.bottom-img{
+    max-width: 50%;
+}
+footer {
+    width: 100%;
+    padding: 45px 20px 55px;
+}
+.container {
+    max-width: 896px;
+    margin: 0 auto;
+}
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 30px;
+}
+.company {
+    width: 260px;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+.logo-icon {
+    width: 38px;
+    height: 32px;
+    background: #4b9f7e;
+    border-radius: 50% 50% 50% 50%;
+    position: relative;
+    overflow: hidden;
+}
+.logo-icon::before {
+    content: "";
+    position: absolute;
+    width: 25px;
+    height: 14px;
+    background: #ffdb70;
+    border-radius: 50% 50% 0 0;
+    top: -1px;
+    left: 6px;
+}
+.coin {
+    position: absolute;
+    width: 38px;
+    height: 17px;
+    background: #4b9f7e;
+    border-top: 4px solid #a8d8c1;
+    bottom: 0;
+    border-radius: 0 0 50% 50%;
+}
+.logo-text {
+    color: #4caf85;
+    font-size: 17px;
+    font-weight: 600;
+}
+.contacts {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    font-size: 14px;
+    margin-bottom: 24px;
+}
+.account {
+    width: 155px;
+    height: 40px;
+    border: 1px solid #e3e3f5;
+    border-radius: 7px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #4caf85;
+    font-size: 14px;
+    font-weight: 600;
+}
+.footer-links {
+    width: 170px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    font-size: 14px;
+    line-height: 22px;
+}
+.footer-bottom {
+    border-top: 1px solid #e9e9f5;
+    padding-top: 17px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    color: #888891;
+    font-size: 12px;
+    line-height: 16px;
+}
+.legal {
+    max-width: 490px;
+}
+.site {
+    text-align: center;
+}
+.studio {
+    text-align: right;
+}
